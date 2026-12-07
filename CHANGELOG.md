@@ -180,12 +180,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 - Updated to support ES2020 syntax
 
-[4.0.19]: https://dev.azure.com/echovoice/Open/_git/eslint-config.js/branchCompare?baseVersion=GT4.0.0&targetVersion=GT4.0.19
-[4.0.0]: https://dev.azure.com/echovoice/Open/_git/eslint-config.js/branchCompare?baseVersion=GT3.3.0&targetVersion=GT4.0.0
-[3.3.0]: https://dev.azure.com/echovoice/Open/_git/eslint-config.js/branchCompare?baseVersion=GT3.2.0&targetVersion=GT3.3.0
-[3.2.0]: https://dev.azure.com/echovoice/Open/_git/eslint-config.js/branchCompare?baseVersion=GT3.1.0&targetVersion=GT3.2.0
-[3.1.0]: https://dev.azure.com/echovoice/Open/_git/eslint-config.js/branchCompare?baseVersion=GT3.0.0&targetVersion=GT3.1.0
-[3.0.0]: https://dev.azure.com/echovoice/Open/_git/eslint-config.js/branchCompare?baseVersion=GT2.6.0&targetVersion=GT3.0.0
-[2.6.0]: https://dev.azure.com/echovoice/Open/_git/eslint-config.js/branchCompare?baseVersion=GT2.5.12&targetVersion=GT2.6.0
-[2.5.12]: https://dev.azure.com/echovoice/Open/_git/eslint-config.js/branchCompare?baseVersion=GT2.5.11&targetVersion=GT2.5.12
-[2.5.11]: https://dev.azure.com/echovoice/Open/_git/eslint-config.js/commits?itemVersion=GT2.5.11
+[4.0.19]: https://github.com/proctorio/eslint-config.js/compare/release/4.0.0...release/4.0.19
+[4.0.0]: https://github.com/proctorio/eslint-config.js/compare/release/3.2.1...release/4.0.0
+[3.3.0]: https://github.com/proctorio/eslint-config.js/compare/release/3.2.0...release/3.2.1
+[3.2.0]: https://github.com/proctorio/eslint-config.js/compare/release/3.1.0...release/3.2.0
+[3.1.0]: https://github.com/proctorio/eslint-config.js/compare/release/3.0.0...release/3.1.0
+[3.0.0]: https://github.com/proctorio/eslint-config.js/compare/release/2.6.0...release/3.0.0
+[2.6.0]: https://github.com/proctorio/eslint-config.js/compare/release/2.5.12...release/2.6.0
+[2.5.12]: https://github.com/proctorio/eslint-config.js/compare/release/2.5.11...release/2.5.12
+[2.5.11]: https://github.com/proctorio/eslint-config.js/commits/release/2.5.11
